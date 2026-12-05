@@ -1,0 +1,37 @@
+name: s3
+on:
+  push:
+    branches: [main]
+permissions:
+  id-token: write
+  contents: read
+concurrency: s3
+jobs:
+  s3:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - id: cfg
+        run: |
+          echo "bucket=$(jq -r .bucket s3.json)" >> "$GITHUB_OUTPUT"
+          echo "region=$(jq -r .region s3.json)" >> "$GITHUB_OUTPUT"
+          echo "role=$(jq -r .role_arn s3.json)" >> "$GITHUB_OUTPUT"
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ steps.cfg.outputs.role }}
+          aws-region: ${{ steps.cfg.outputs.region }}
+      - env:
+          B: ${{ steps.cfg.outputs.bucket }}
+        run: |
+          set -euo pipefail
+          for id in $(jq -r '.packs | keys[]' index.json); do
+            f=$(jq -r --arg i "$id" '.packs[$i].file' index.json)
+            sha=$(jq -r --arg i "$id" '.packs[$i].sha256' index.json)
+            if aws s3api head-object --bucket "$B" --key "packs/$id/$f" > /dev/null 2>&1; then continue; fi
+            git fetch -q --depth 1 origin "pack-$id"
+            git cat-file blob "FETCH_HEAD:$f" > "$RUNNER_TEMP/$f"
+            echo "$sha  $RUNNER_TEMP/$f" | sha256sum -c -
+            aws s3 cp "$RUNNER_TEMP/$f" "s3://$B/packs/$id/$f" --content-type application/octet-stream --cache-control "public, max-age=31536000, immutable"
+            aws s3 rm "s3://$B/packs/$id/" --recursive --exclude "$f"
+          done
+          aws s3 cp index.json "s3://$B/packs/index.json" --content-type application/json --cache-control "no-cache"

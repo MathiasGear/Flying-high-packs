@@ -1,0 +1,5 @@
+{
+ "bucket": "flying-high-downloads-245188385027",
+ "region": "eu-north-1",
+ "role_arn": "arn:aws:iam::245188385027:role/flying-high-upload"
+}

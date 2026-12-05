@@ -4,7 +4,7 @@
   "test": {
    "version": 1,
    "file": "test-1.pck",
-   "url": "https://raw.githubusercontent.com/MathiasGear/Flying-high-packs/pack-test/test-1.pck",
+   "url": "https://flying-high-downloads-245188385027.s3.eu-north-1.amazonaws.com/packs/test/test-1.pck",
    "bytes": 192,
    "sha256": "7d307788dfd76bc2b176bb2fc03902e08e8ba724ba2815c0f5cf5f982cbcc5d5",
    "min_app": "0.26.0"
