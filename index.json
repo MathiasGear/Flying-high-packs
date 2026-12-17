@@ -32,6 +32,14 @@
    "bytes": 23931040,
    "sha256": "ed307997e6b634cc2697f4eaf41672fbf3bbe8f0607b6d618ec64b469e23b359",
    "min_app": "0.70.0"
+  },
+  "looks": {
+   "version": 1,
+   "file": "looks-1.pck",
+   "url": "https://flying-high-downloads-245188385027.s3.eu-north-1.amazonaws.com/packs/looks/looks-1.pck",
+   "bytes": 2029220,
+   "sha256": "c48d13a327b0351121be0896156685c7d07bf1d12dc97dbf46d588dbf2b893e6",
+   "min_app": "0.77.0"
   }
  }
 }
