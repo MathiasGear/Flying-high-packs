@@ -34,11 +34,11 @@
    "min_app": "0.70.0"
   },
   "looks": {
-   "version": 2,
-   "file": "looks-2.pck",
-   "url": "https://flying-high-downloads-245188385027.s3.eu-north-1.amazonaws.com/packs/looks/looks-2.pck",
-   "bytes": 3292084,
-   "sha256": "1451ab36e74ee04ab0486a0977bd411a4921696c5b85fa80b644aec9e7a18ac1",
+   "version": 3,
+   "file": "looks-3.pck",
+   "url": "https://flying-high-downloads-245188385027.s3.eu-north-1.amazonaws.com/packs/looks/looks-3.pck",
+   "bytes": 5037668,
+   "sha256": "3098eac53937226e26fdb2e29a874c6aa41ec413fd5b47abfb904bd26c14a022",
    "min_app": "0.77.0"
   }
  }
