@@ -40,6 +40,14 @@
    "bytes": 10557596,
    "sha256": "2fa4f8f76070354426f1dccb28ede730e3072df0af9d7dbc1d579050eea01bcb",
    "min_app": "0.77.0"
+  },
+  "gardens_variants": {
+   "version": 1,
+   "file": "gardens_variants-1.pck",
+   "url": "https://flying-high-downloads-245188385027.s3.eu-north-1.amazonaws.com/packs/gardens_variants/gardens_variants-1.pck",
+   "bytes": 4855032,
+   "sha256": "02727426db51db3aa23353701cf37b6db88e5d7951aad565c24067828790357c",
+   "min_app": "0.82.0"
   }
  }
 }
