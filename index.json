@@ -56,6 +56,14 @@
    "bytes": 887328,
    "sha256": "8d699c9eeac1e83c443a10c3b6e510c4a9473096dd255886d0ee3c519802dfcd",
    "min_app": "0.86.0"
+  },
+  "event_s0": {
+   "version": 1,
+   "file": "event_s0-1.pck",
+   "url": "https://flying-high-downloads-245188385027.s3.eu-north-1.amazonaws.com/packs/event_s0/event_s0-1.pck",
+   "bytes": 524956,
+   "sha256": "84fb48f39fb82d5a3070fd7059b1d96962d96842197117f9a30e05703380f3bb",
+   "min_app": "0.86.0"
   }
  }
 }
