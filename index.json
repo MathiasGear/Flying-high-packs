@@ -58,11 +58,11 @@
    "min_app": "0.86.0"
   },
   "event_s0": {
-   "version": 1,
-   "file": "event_s0-1.pck",
-   "url": "https://flying-high-downloads-245188385027.s3.eu-north-1.amazonaws.com/packs/event_s0/event_s0-1.pck",
-   "bytes": 524956,
-   "sha256": "84fb48f39fb82d5a3070fd7059b1d96962d96842197117f9a30e05703380f3bb",
+   "version": 2,
+   "file": "event_s0-2.pck",
+   "url": "https://flying-high-downloads-245188385027.s3.eu-north-1.amazonaws.com/packs/event_s0/event_s0-2.pck",
+   "bytes": 1481752,
+   "sha256": "59d4b4c5e86a524af3d3c285ca75750065d52e668ea0c537903af1990c6c3b6c",
    "min_app": "0.86.0"
   }
  }
