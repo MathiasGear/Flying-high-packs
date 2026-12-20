@@ -34,11 +34,11 @@
    "min_app": "0.70.0"
   },
   "looks": {
-   "version": 5,
-   "file": "looks-5.pck",
-   "url": "https://flying-high-downloads-245188385027.s3.eu-north-1.amazonaws.com/packs/looks/looks-5.pck",
-   "bytes": 14945224,
-   "sha256": "9b524d1dea1fc516342fc7f72b659d512dbb9b5e05600ea8c74153afbea0184d",
+   "version": 6,
+   "file": "looks-6.pck",
+   "url": "https://flying-high-downloads-245188385027.s3.eu-north-1.amazonaws.com/packs/looks/looks-6.pck",
+   "bytes": 16958660,
+   "sha256": "5d98f6ec0486ffb9eba670f60268a8377c26d9760e0c9e3de601a54f76b63a83",
    "min_app": "0.77.0"
   },
   "gardens_variants": {
