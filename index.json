@@ -64,6 +64,14 @@
    "bytes": 1481752,
    "sha256": "59d4b4c5e86a524af3d3c285ca75750065d52e668ea0c537903af1990c6c3b6c",
    "min_app": "0.86.0"
+  },
+  "storybook_gardens_v1": {
+   "version": 1,
+   "file": "storybook_gardens-1.pck",
+   "url": "https://flying-high-downloads-245188385027.s3.eu-north-1.amazonaws.com/packs/storybook_gardens_v1/storybook_gardens-1.pck",
+   "bytes": 20447204,
+   "sha256": "2a986db090fdced70dbd07ca5b8da6ed2cda572313710972315632fd9f7762d5",
+   "min_app": "0.93.0"
   }
  }
 }
