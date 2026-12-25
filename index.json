@@ -80,6 +80,14 @@
    "bytes": 25542928,
    "sha256": "6c6080b6325c63462e5a4ed88387dedc4cc60c41cd76315372415cffad14afea",
    "min_app": "0.99.0"
+  },
+  "offers": {
+   "version": 1,
+   "file": "offers-1.pck",
+   "url": "https://flying-high-downloads-245188385027.s3.eu-north-1.amazonaws.com/packs/offers/offers-1.pck",
+   "bytes": 5094808,
+   "sha256": "6f01437fe334b47215af0f8c32ec380f08da3cf94912c3c44c1905dc66a6003b",
+   "min_app": "0.99.3"
   }
  }
 }
