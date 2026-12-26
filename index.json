@@ -104,6 +104,14 @@
    "bytes": 25648680,
    "sha256": "e4cba9112d9fd8c6efaa9e2ab101b427431f6fef04b5862445e0ceef3eb1d53c",
    "min_app": "0.99.6"
+  },
+  "storybook_forest_v1": {
+   "version": 1,
+   "file": "storybook_forest-1.pck",
+   "url": "https://flying-high-downloads-245188385027.s3.eu-north-1.amazonaws.com/packs/storybook_forest_v1/storybook_forest-1.pck",
+   "bytes": 13942940,
+   "sha256": "dabc60c322a04cede62e59e6d42edcbe1f3e21bef4ddcff9696e79f94b87a2a0",
+   "min_app": "0.99.7"
   }
  }
 }
