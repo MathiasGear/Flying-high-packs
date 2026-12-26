@@ -112,6 +112,14 @@
    "bytes": 13942940,
    "sha256": "dabc60c322a04cede62e59e6d42edcbe1f3e21bef4ddcff9696e79f94b87a2a0",
    "min_app": "0.99.7"
+  },
+  "storybook_ramparts_v1": {
+   "version": 1,
+   "file": "storybook_ramparts-1.pck",
+   "url": "https://flying-high-downloads-245188385027.s3.eu-north-1.amazonaws.com/packs/storybook_ramparts_v1/storybook_ramparts-1.pck",
+   "bytes": 18458740,
+   "sha256": "6d9f7fa6d98f9a26d68c96d62c715e3fbd4fb42196a8b8f2b2fed066a266fd7c",
+   "min_app": "0.99.7"
   }
  }
 }
