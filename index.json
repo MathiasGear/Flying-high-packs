@@ -120,6 +120,14 @@
    "bytes": 18458740,
    "sha256": "6d9f7fa6d98f9a26d68c96d62c715e3fbd4fb42196a8b8f2b2fed066a266fd7c",
    "min_app": "0.99.7"
+  },
+  "faction_creatures": {
+   "version": 1,
+   "file": "faction_creatures-1.pck",
+   "url": "https://flying-high-downloads-245188385027.s3.eu-north-1.amazonaws.com/packs/faction_creatures/faction_creatures-1.pck",
+   "bytes": 4741800,
+   "sha256": "c39153fa5e36aaa9560baa72e9991cdea2619fab512eff4f89f6f81652d7de58",
+   "min_app": "0.99.9"
   }
  }
 }
