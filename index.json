@@ -26,11 +26,11 @@
    "min_app": "0.36.0"
   },
   "area3": {
-   "version": 3,
-   "file": "area3-3.pck",
-   "url": "https://flying-high-downloads-245188385027.s3.eu-north-1.amazonaws.com/packs/area3/area3-3.pck",
-   "bytes": 27168108,
-   "sha256": "5e2816335bae3ab9cd4e11f9d282c68a5471fbdbafb41551e026c1275b701b39",
+   "version": 4,
+   "file": "area3-4.pck",
+   "url": "https://flying-high-downloads-245188385027.s3.eu-north-1.amazonaws.com/packs/area3/area3-4.pck",
+   "bytes": 27319020,
+   "sha256": "214418555d0a839fb2aea736bc31b23a84ad683b6175ab118470304893138fc2",
    "min_app": "0.70.0"
   },
   "looks": {
